@@ -15,7 +15,7 @@ A collection of smaller portfolio concepts around operations, analytics and proc
 
 All example records are synthetic. No real company, people, suppliers, vehicle plates, financial results, credentials, file paths or internal links are included. P10 deliberately contains no financial projections or real numbers. P11 is explicitly a process-planning artifact, not a completed implementation. Do not claim efficiency, savings or service improvements without evidence.
 
-The project folders are draft materials within the local portfolio package. None has been published to GitHub.
+Part of the [portfolio site](https://viniciusfreitas0.github.io/).
 
 ---
 
@@ -36,7 +36,7 @@ Uma coleção de conceitos menores de portfólio sobre operações, analytics e 
 
 Todos os registros de exemplo são sintéticos. Não há empresa, pessoas, fornecedores, placas, resultados financeiros, credenciais, caminhos de arquivo ou links internos reais. P10 deliberadamente não contém projeções financeiras nem valores reais. P11 é explicitamente um artefato de planejamento de processo, não uma implementação concluída. Não reivindique eficiência, economias ou melhorias de serviço sem evidências.
 
-As pastas são materiais de rascunho do pacote local do portfólio. Nenhuma foi publicada no GitHub.
+Parte do [site do portfólio](https://viniciusfreitas0.github.io/).
 
 ---
 
