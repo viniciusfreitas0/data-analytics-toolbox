@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <body style="font-family:Arial,sans-serif;color:#14211d;line-height:1.55">
-  <h1>Daily maintenance check-in · {{SyntheticDate}}</h1>
-  <p>This layout is a template only. Replace tokens only from an approved, sanitized source.</p>
+  <h1>Check-in diário de lojas e CDs · {{SyntheticDate}}</h1>
+  <p>Este layout é apenas um modelo. Substitua os tokens somente a partir de uma fonte aprovada e sanitizada.</p>
   <table role="presentation" cellpadding="8" cellspacing="0" border="1">
-    <tr><th>Indicator</th><th>Illustrative value</th></tr>
-    <tr><td>Internal work</td><td>{{InternalCount}}</td></tr>
-    <tr><td>External work</td><td>{{ExternalCount}}</td></tr>
-    <tr><td>Internal share</td><td>{{InternalShare}}</td></tr>
-    <tr><td>Vehicles released</td><td>{{VehiclesReleased}}</td></tr>
+    <tr><th>Indicador</th><th>Valor ilustrativo</th></tr>
+    <tr><td>Pedidos da equipe própria</td><td>{{OwnTeamCount}}</td></tr>
+    <tr><td>Pedidos de parceiros</td><td>{{PartnerCount}}</td></tr>
+    <tr><td>Participação própria</td><td>{{OwnTeamShare}}</td></tr>
+    <tr><td>Pedidos expedidos no prazo</td><td>{{ShippedOnTime}}</td></tr>
   </table>
-  <h2>External service sample list</h2>
-  <ul>{{SyntheticExternalServiceRows}}</ul>
-  <p><a href="{{ApprovedCheckInLink}}">Open the approved check-in form</a></p>
-  <p>This sample contains no recipients, operational records or working link.</p>
+  <h2>Lista de exemplo de pedidos atendidos por parceiros</h2>
+  <ul>{{SyntheticPartnerOrderRows}}</ul>
+  <p><a href="{{ApprovedCheckInLink}}">Abrir o formulário de check-in aprovado</a></p>
+  <p>Este exemplo não contém destinatários, registros operacionais nem link funcional.</p>
 </body>
 </html>

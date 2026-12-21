@@ -1,12 +1,12 @@
-# P8 · Material Lead Time & Consumption Analysis
+# P8 · SKU ABC Curve & Purchase Lead Time Analysis
 
-**Concept:** Excel analysis of categorized material movements, consumption and purchase-to-receipt lead time.
+**Concept:** Excel analysis of categorized electronics SKU movements, ABC curve, outbound volume and purchase-to-receipt lead time.
 
 ## English
 
 ### Analytical scope
 
-The method ranks the top 20 items by incoming quantity and by value, then pairs entries with corresponding issues/consumption. Lead time is defined as elapsed time between purchase-order issue and material receipt. The analysis can be summarized by month and center and joined to a categorized item list.
+The method ranks the top 20 SKUs by incoming quantity and by value and builds an ABC curve, then pairs entries with corresponding issues/consumption. Lead time is defined as elapsed time between purchase-order issue and SKU receipt at the distribution center. The analysis can be summarized by month and center and joined to a categorized SKU list.
 
 ### Proposed outputs
 
@@ -23,7 +23,7 @@ No financial amounts, actual item descriptions, supplier identities or measured 
 
 ### Escopo analítico
 
-O método classifica os 20 principais itens por quantidade de entrada e por valor e relaciona as entradas às respectivas saídas/consumos. O lead time é definido como o tempo entre a emissão do pedido de compra e o recebimento do material. A análise pode ser consolidada por mês e centro e cruzada com uma lista categorizada de itens.
+O método classifica os 20 principais SKUs por quantidade de entrada e por valor e monta uma curva ABC e relaciona as entradas às respectivas saídas/consumos. O lead time é definido como o tempo entre a emissão do pedido de compra e o recebimento do SKU no centro de distribuição. A análise pode ser consolidada por mês e centro e cruzada com uma lista categorizada de itens.
 
 ### Saídas propostas
 

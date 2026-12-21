@@ -1,4 +1,4 @@
-# P10 · Insourcing Studies & Annual Planning Scenarios
+# P10 · Logistics Insourcing Studies & Annual Planning Scenarios
 
 **Methodology only:** a structured comparison of internalization options and planning scenarios. No actual figures are supplied.
 
@@ -6,7 +6,7 @@
 
 ### Decision question
 
-The study framework compares a potential internal service model for body and paint with the existing alternative, using an agreed scope and documented assumptions. It is a methodology outline only; it does not claim a completed business case.
+The study framework compares a potential in-house logistics operation (own fulfillment and distribution) with the existing partner alternative, using an agreed scope and documented assumptions. It is a methodology outline only; it does not claim a completed business case.
 
 ### Scenario design
 
@@ -26,7 +26,7 @@ Document the source, date, owner and confidence of each assumption; make sensiti
 
 ### Pergunta de decisão
 
-A estrutura de estudo compara uma possível operação interna de funilaria e pintura com a alternativa existente, usando escopo acordado e premissas documentadas. É somente um roteiro metodológico; não afirma que um business case tenha sido concluído.
+A estrutura de estudo compara uma possível operação logística própria (expedição e distribuição internas) com a alternativa existente de parceiros, usando escopo acordado e premissas documentadas. É somente um roteiro metodológico; não afirma que um business case tenha sido concluído.
 
 ### Desenho dos cenários
 

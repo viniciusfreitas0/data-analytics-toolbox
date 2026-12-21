@@ -1,5 +1,7 @@
-SyntheticItemKey,CategoryKey,Month,ReceivedQty,IssuedQty,UnitValueIndex,PurchaseOrderDate,ReceiptDate,LeadTimeDays,SyntheticCenterKey
-ITEM-001,filter,2026-01,24,18,1.4,2026-01-03,2026-01-13,10,CENTER-A
-ITEM-002,tire,2026-01,8,7,3.2,2026-01-05,2026-01-19,14,CENTER-B
-ITEM-003,consumable,2026-02,31,27,0.8,2026-02-02,2026-02-11,9,CENTER-A
-ITEM-004,battery,2026-02,12,9,2.6,2026-02-04,2026-02-18,14,CENTER-C
+SyntheticSkuKey,CategoryKey,Month,ReceivedQty,OutboundQty,UnitValueIndex,PurchaseOrderDate,ReceiptDate,LeadTimeDays,SyntheticDcKey,AbcClass
+SKU-0417,audio,2026-03,312,287,1.7,2026-03-02,2026-03-16,14,CD-SUL,A
+SKU-0731,displays,2026-03,96,88,6.4,2026-03-04,2026-03-25,21,CD-OESTE,A
+SKU-0610,power,2026-04,448,401,0.9,2026-04-01,2026-04-12,11,CD-LESTE,B
+SKU-0522,network,2026-04,137,129,2.6,2026-04-06,2026-04-23,17,CD-NORTE,B
+SKU-0884,sensors,2026-04,54,47,1.2,2026-04-08,2026-04-29,21,CD-SUL,C
+SKU-0695,peripherals,2026-05,265,240,1.4,2026-05-05,2026-05-18,13,CD-OESTE,B
