@@ -1,0 +1,5 @@
+SyntheticItemKey,CategoryKey,Month,ReceivedQty,IssuedQty,UnitValueIndex,PurchaseOrderDate,ReceiptDate,LeadTimeDays,SyntheticCenterKey
+ITEM-001,filter,2026-01,24,18,1.4,2026-01-03,2026-01-13,10,CENTER-A
+ITEM-002,tire,2026-01,8,7,3.2,2026-01-05,2026-01-19,14,CENTER-B
+ITEM-003,consumable,2026-02,31,27,0.8,2026-02-02,2026-02-11,9,CENTER-A
+ITEM-004,battery,2026-02,12,9,2.6,2026-02-04,2026-02-18,14,CENTER-C

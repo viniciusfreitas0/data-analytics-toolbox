@@ -1,0 +1,14 @@
+flowchart TD
+    A[Approved stopped-vehicle event] --> B[Assign maintenance type and status]
+    B --> C[Start elapsed-time clock using approved calendar]
+    C --> D{Deadline reached for this maintenance type?}
+    D -- No --> E[Continue monitoring in time band]
+    E --> D
+    D -- Yes --> F[Notify accountable role]
+    F --> G{Status updated by owner?}
+    G -- Yes --> H[Record update and reassess time band]
+    H --> C
+    G -- No --> I[Escalate to next approved hierarchy level]
+    I --> J{Authorized closure?}
+    J -- Yes --> K[Close with reason and timestamp]
+    J -- No --> C

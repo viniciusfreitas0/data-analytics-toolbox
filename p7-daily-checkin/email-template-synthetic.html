@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<body style="font-family:Arial,sans-serif;color:#14211d;line-height:1.55">
+  <h1>Daily maintenance check-in · {{SyntheticDate}}</h1>
+  <p>This layout is a template only. Replace tokens only from an approved, sanitized source.</p>
+  <table role="presentation" cellpadding="8" cellspacing="0" border="1">
+    <tr><th>Indicator</th><th>Illustrative value</th></tr>
+    <tr><td>Internal work</td><td>{{InternalCount}}</td></tr>
+    <tr><td>External work</td><td>{{ExternalCount}}</td></tr>
+    <tr><td>Internal share</td><td>{{InternalShare}}</td></tr>
+    <tr><td>Vehicles released</td><td>{{VehiclesReleased}}</td></tr>
+  </table>
+  <h2>External service sample list</h2>
+  <ul>{{SyntheticExternalServiceRows}}</ul>
+  <p><a href="{{ApprovedCheckInLink}}">Open the approved check-in form</a></p>
+  <p>This sample contains no recipients, operational records or working link.</p>
+</body>
+</html>

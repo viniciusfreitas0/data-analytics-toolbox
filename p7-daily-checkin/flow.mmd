@@ -1,0 +1,9 @@
+flowchart TD
+    A[Scheduled trigger] --> B[Resolve prior business date]
+    B --> C[Run approved Power BI query]
+    C --> D{Data available?}
+    D -- Yes --> E[Render synthetic-layout HTML]
+    E --> F[Send to approved group]
+    F --> G[Write delivery status without recipient data]
+    D -- No --> H[Log sanitized issue]
+    H --> I[Manual review]

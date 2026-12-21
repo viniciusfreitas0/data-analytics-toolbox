@@ -1,0 +1,15 @@
+stateDiagram-v2
+    [*] --> Submitted
+    Submitted --> Triage
+    Triage --> Questions
+    Questions --> Triage
+    Triage --> InProgress
+    InProgress --> Completed
+    Completed --> Confirmed
+    Completed --> Reopened
+    Reopened --> Triage
+    Submitted --> Cancelled
+    Triage --> Cancelled
+    InProgress --> Cancelled
+    Confirmed --> [*]
+    Cancelled --> [*]
